@@ -1,0 +1,208 @@
+/* Basic reset and font imports */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+}
+
+
+/* Header */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.main-nav ul {
+    list-style: none;
+    display: flex;
+}
+
+.main-nav li {
+    margin: 0 15px;
+}
+
+.main-nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+}
+
+.enroll-btn {
+    background-color: #ff8c00;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+/* Hero Section */
+
+.hero-section {
+    background-image: url('https://images.squarespace-cdn.com/content/v1/5cd9c98b0490791c5de0b3ae/1597330929323-CBWQ1QLDXHKBRRCXPV2U/2019-07-18-Smart-Schools-Graduation-+Ceremony-3150-Com.jpg?format=2500w');
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-content {
+    background-color: rgba(0, 0, 0, 0.5);
+    /* Semi-transparent overlay */
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.hero-content h1 {
+    font-size: 3em;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.hero-buttons .enroll-today,
+.hero-buttons .hablamos-espanol {
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 0 10px;
+}
+
+.hero-buttons .enroll-today {
+    background-color: #ff8c00;
+    color: white;
+}
+
+.hero-buttons .hablamos-espanol {
+    background-color: #ff8c00;
+    color: white;
+}
+
+
+/* Info and Funding Sections */
+
+.info-section,
+.funding-section {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.info-section h2,
+.funding-section h2 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.info-section p,
+.funding-section p {
+    max-width: 600px;
+    margin: 0 auto 20px;
+}
+
+.contact-us,
+.learn-more {
+    background-color: #ff8c00;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+
+/* Footer */
+
+.footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.footer-cta {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #555;
+    /* A darker gray for the cta section */
+    padding: 20px;
+    margin-bottom: 30px;
+}
+
+.footer-cta h3 {
+    margin-right: 20px;
+}
+
+.enroll-today-footer {
+    background-color: #ff8c00;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.footer-nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.footer-nav li {
+    margin: 10px 15px;
+}
+
+.footer-nav a {
+    text-decoration: none;
+    color: white;
+}
+
+.footer-bottom {
+    border-top: 1px solid #555;
+    padding-top: 20px;
+}
+
+.footer-bottom address,
+.footer-bottom .copyright {
+    margin-top: 10px;
+}
+
+.social-media {
+    margin-top: 20px;
+}
